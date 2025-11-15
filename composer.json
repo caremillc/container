@@ -1,0 +1,19 @@
+{
+    "name": "caremillc/container",
+    "description": "Careminate PHP Logger",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Careminate\\Containers\\": "container/"
+        }
+    },
+    "require": {
+        "php": ">=8.0",
+        "psr/container": "^2.0",
+        "psr/log": "^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "minimum-stability": "stable"
+}

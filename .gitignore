@@ -1,0 +1,10 @@
+#folders 
+/vendor/
+
+
+#files
+.idea/
+.env
+notes.txt
+composer.lock 
+/storage/*
